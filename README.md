@@ -1,39 +1,44 @@
-# React + TypeScript + Vite
+# Nexus Music Publishing
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website for a music publisher that represents African composers.
 
-Currently, two official plugins are available:
+**Live site:** [nexus-music-publishing.vercel.app](https://nexus-music-publishing.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## What's inside
 
-## Expanding the ESLint configuration
+- Public pages for services, catalogue, team, testimonials and FAQs
+- News and legal insights blog, with article pages
+- Admin sign-in, password reset and screens for managing insights
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Tech stack
 
-- Configure the top-level `parserOptions` property like this:
+React 18, TypeScript, Vite, Redux Toolkit, styled-components, GSAP.
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
+## Run it locally
+
+You need Node.js 22.12 or later.
+
+```bash
+npm install
+npm run dev
 ```
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
-# Nexus-Music-Publishing
-# Nexus-Music-Publishing
-# Nexus-Music-Publishing
-# Nexus-Music-Publishing
-# Nexus-Music-Publishing
-# Nexus-Music-Publishing
-# Nexus-Music-Publishing
-# Nexus-Music-Publishing
-# Nexus-Music-Publishing
+Open [localhost:5173](http://localhost:5173).
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Serve the production build locally |
+| `npm run lint` | Check code style |
+
+## Project structure
+
+```text
+src/Pages/        Public pages
+src/Components/   Page sections
+src/Admin/        Admin screens
+src/Redux/        State and API calls
+```
